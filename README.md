@@ -44,6 +44,15 @@ The screenshot below confirms that all 3 users are successfully assigned a Micro
 
 ---
 
+### Note on Custom Domain Architecture
+While enterprise environments utilize verified custom domains (e.g., `company.com`), this lab purposefully utilizes the default `.onmicrosoft.com` routing domain. This design choice:
+1. Keeps the sandbox environment 100% cost-free.
+2. Completely isolates the test tenant from live production business email routing.
+3. Allows for full validation of MD-102 endpoint profiles, as the underlying Entra ID and Intune mechanics remain identical regardless of the domain suffix.
+
+*Production Knowledge Note:* In a live corporate deployment, I would verify the custom domain via DNS TXT records and configure the required `EnterpriseEnrollment` and `EnterpriseRegistration` CNAME records to facilitate seamless device enrollment.
+
+
 ## 🚀 Next Milestones
 - [ ] Create dynamic and static security groups for targeted policy deployment.
 - [ ] Configure Windows Autopilot deployment profiles.
