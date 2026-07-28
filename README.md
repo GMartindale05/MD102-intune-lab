@@ -52,6 +52,7 @@ While enterprise environments utilize verified custom domains (e.g., `company.co
 
 *Production Knowledge Note:* In a live corporate deployment, I would verify the custom domain via DNS TXT records and configure the required `EnterpriseEnrollment` and `EnterpriseRegistration` CNAME records to facilitate seamless device enrollment.
 
+---
 
 ## 🚀 Next Milestones
 - [ ] Create dynamic and static security groups for targeted policy deployment.
